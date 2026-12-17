@@ -1,0 +1,143 @@
+.project-board
+{
+    padding: 20px;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.board-header
+{
+    margin-bottom: 25px;
+}
+
+.board-header h1
+{
+    margin-bottom: 8px;
+    color: var(--text-color);
+}
+
+.board-header p
+{
+    color: var(--secondary-text-color);
+}
+
+.board-columns
+{
+    display: grid;
+    grid-template-columns: repeat(3, minmax(250px, 1fr));
+    gap: 20px;
+    overflow-x: auto;
+    padding-bottom: 12px;
+}
+
+.board-column
+{
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.board-column
+{
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 18px;
+    min-height: 400px;
+}
+
+.board-column h2
+{
+    font-size: 18px;
+    margin-bottom: 18px;
+    color: var(--text-color);
+}
+
+.board-tasks
+{
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.board-task
+{
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    padding: 16px;
+    border-radius: 10px;
+    border: 1px solid var(--border-color);
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.04);
+}
+
+.board-task h3
+{
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: var(--text-color);
+}
+
+.board-task-project,
+.board-task p
+{
+    font-size: 13px;
+    color: var(--secondary-text-color);
+    margin-bottom: 10px;
+}
+
+.board-task-priority
+{
+    display: inline-block;
+    padding: 4px 9px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.priority-high
+{
+    background-color: #fee2e2;
+    color: #b91c1c;
+}
+
+.priority-medium
+{
+    background-color: #fef3c7;
+    color: #92400e;
+}
+
+.priority-low
+{
+    background-color: #dcfce7;
+    color: #166534;
+}
+
+
+.board-task
+{
+    min-width: 0;
+    overflow-wrap: anywhere;
+    box-sizing: border-box;
+}
+
+
+@media (max-width: 650px)
+{
+    .project-board
+    {
+        padding: 12px;
+    }
+
+    .board-columns
+    {
+        grid-template-columns: repeat(3, minmax(250px, 1fr));
+        gap: 12px;
+    }
+
+    .board-column
+    {
+        padding: 14px;
+        min-height: 350px;
+    }
+}

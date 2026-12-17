@@ -1,0 +1,301 @@
+
+.profile-page
+{
+    padding: 30px;
+    width: 100%;
+    min-width: 0;
+    box-sizing: border-box;
+}
+
+.profile-header
+{
+    margin-bottom: 30px;
+}
+
+.profile-header h1
+{
+    margin-bottom: 8px;
+    color: var(--text-color);
+}
+
+.profile-header p
+{
+    color: var(--secondary-text-color);
+}
+
+.profile-card
+{
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.profile-overview
+{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-width: 0;
+}
+
+.profile-avatar
+{
+    width: 75px;
+    height: 75px;
+    min-width: 75px;
+    border-radius: 50%;
+    background-color: #4f46e5;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.profile-overview-info
+{
+    flex: 1;
+    min-width: 0;
+}
+
+.profile-overview-info h2
+{
+    margin: 0 0 6px;
+    overflow-wrap: anywhere;
+}
+
+.profile-overview-info p
+{
+    margin: 0 0 8px;
+    color: var(--secondary-text-color);
+}
+
+.profile-overview-info span
+{
+    font-size: 12px;
+    color: var(--secondary-text-color);
+}
+
+.profile-edit-button,
+.profile-form-actions button
+{
+    padding: 10px 16px;
+    border: none;
+    border-radius: 7px;
+    background-color: #4f46e5;
+    color: white;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.profile-edit-button:disabled
+{
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.profile-divider
+{
+    height: 1px;
+    background-color: var(--border-color);
+    margin: 25px 0;
+}
+
+.profile-section-header
+{
+    margin-bottom: 25px;
+}
+
+.profile-section-header h2
+{
+    margin: 0 0 8px;
+    font-size: 19px;
+}
+
+.profile-section-header p
+{
+    margin: 0;
+    color: var(--secondary-text-color);
+    font-size: 14px;
+}
+
+.profile-form-grid
+{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.profile-form-group
+{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-width: 0;
+}
+
+.profile-form-group label
+{
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.profile-form-group input,
+.profile-form-group textarea
+{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    font-family: Arial;
+    font-size: 14px;
+}
+
+.profile-form-group input:disabled,
+.profile-form-group textarea:disabled
+{
+    opacity: 0.8;
+    cursor: not-allowed;
+}
+
+.profile-form-group textarea
+{
+    resize: vertical;
+}
+
+.profile-bio-group
+{
+    grid-column: 1 / -1;
+}
+
+.profile-form-actions
+{
+    display: flex;
+    gap: 10px;
+    margin-top: 25px;
+    flex-wrap: wrap;
+}
+
+.profile-form-actions button:last-child
+{
+    background-color: var(--background-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+.profile-save-message
+{
+    color: #269b59;
+    font-size: 14px;
+    margin-top: 15px;
+}
+
+.account-information .profile-section-header
+{
+    margin-bottom: 15px;
+}
+
+.account-info-row
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    padding: 16px 0;
+    border-top: 1px solid var(--border-color);
+    font-size: 14px;
+}
+
+.account-info-row span
+{
+    color: var(--secondary-text-color);
+}
+
+.account-info-row strong
+{
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+.account-info-row .account-status
+{
+    color: #269b59;
+}
+
+@media (max-width: 650px)
+{
+    .profile-page
+    {
+        padding: 15px;
+    }
+
+    .profile-card
+    {
+        padding: 18px;
+    }
+
+    .profile-overview
+    {
+        flex-wrap: wrap;
+    }
+
+    .profile-edit-button
+    {
+        margin-left: auto;
+    }
+
+    .profile-form-grid
+    {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-bio-group
+    {
+        grid-column: auto;
+    }
+
+    .account-info-row
+    {
+        align-items: flex-start;
+    }
+}
+
+@media (max-width: 380px)
+{
+    .profile-overview
+    {
+        gap: 12px;
+    }
+
+    .profile-avatar
+    {
+        width: 60px;
+        height: 60px;
+        min-width: 60px;
+        font-size: 20px;
+    }
+
+    .profile-edit-button
+    {
+        width: 100%;
+    }
+
+    .account-info-row
+    {
+        flex-direction: column;
+        gap: 6px;
+    }
+
+    .account-info-row strong
+    {
+        text-align: left;
+    }
+}

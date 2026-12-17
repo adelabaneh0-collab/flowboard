@@ -1,0 +1,85 @@
+body
+{
+  background-color:rgb(232, 230, 230);
+  font-family:arial;
+  padding:0px;
+  margin:0px;
+}
+
+main
+{
+  padding-left:25px;
+}
+
+/* Main layout css startrs */
+
+:root {
+  --background-color: rgb(232, 230, 230);
+  --surface-color: white;
+  --text-color: #222;
+  --secondary-text-color: #777;
+  --border-color: #e5e5e5;
+}
+
+.dark-theme {
+  --background-color: #18191c;
+  --surface-color: #24262b;
+  --text-color: #f1f1f1;
+  --secondary-text-color: #aaa;
+  --border-color: #383a40;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: Arial;
+  padding: 0;
+  margin: 0;
+}
+
+.layout
+{
+    background-color: var(--background-color);
+    color: var(--text-color);
+    display: grid;
+    grid-template-columns: 132px minmax(0, 1fr);
+    min-height: 100vh;
+    width: 100%;
+}
+
+.main-content
+{
+    grid-column: 2;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    width: 100%;
+}
+
+.main-content main
+{
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+
+/* Main layout css ends */
+
+
+
+.dashboard-charts
+{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+@media (max-width: 900px)
+{
+    .dashboard-charts
+    {
+        grid-template-columns: 1fr;
+    }
+}

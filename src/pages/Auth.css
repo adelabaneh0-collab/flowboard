@@ -1,0 +1,130 @@
+.auth-page
+{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    box-sizing: border-box;
+    background-color: var(--background-color);
+    color: var(--text-color);
+}
+
+.auth-card
+{
+    width: 100%;
+    max-width: 400px;
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 32px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.auth-card h1
+{
+    font-size: 26px;
+    margin: 0 0 6px 0;
+    color: var(--text-color);
+}
+
+.auth-subtitle
+{
+    color: var(--secondary-text-color);
+    font-size: 14px;
+    margin: 0 0 24px 0;
+}
+
+.auth-group
+{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+    margin-bottom: 16px;
+}
+
+.auth-group label
+{
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--text-color);
+}
+
+.auth-group input
+{
+    padding: 11px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 7px;
+    font-size: 14px;
+    outline: none;
+    background-color: var(--background-color);
+    color: var(--text-color);
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.auth-group input:focus
+{
+    border-color: #2563eb;
+}
+
+.auth-submit
+{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    margin-top: 4px;
+}
+
+.auth-submit:hover
+{
+    background-color: #1d4ed8;
+}
+
+.auth-submit:disabled
+{
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.auth-error
+{
+    background-color: #fee2e2;
+    color: #dc2626;
+    padding: 10px 12px;
+    border-radius: 7px;
+    font-size: 14px;
+    margin-top: 16px;
+}
+
+.auth-switch
+{
+    margin-top: 20px;
+    text-align: center;
+    font-size: 14px;
+    color: var(--secondary-text-color);
+}
+
+.auth-switch button
+{
+    background: none;
+    border: none;
+    color: #2563eb;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    padding: 0;
+}
+
+.auth-switch button:hover
+{
+    text-decoration: underline;
+}

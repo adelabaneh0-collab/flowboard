@@ -1,0 +1,77 @@
+/* Dashboard Stats Layout */
+
+.dashboard-stats
+{
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 15px;
+    width: 100%;
+    margin: 20px 0;
+    box-sizing: border-box;
+}
+
+
+/* Individual Stat Cards */
+
+.stat-card-div
+{
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 16px 18px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.stat-card-div:hover
+{
+    transform: translateY(-3px);
+    box-shadow: 0 5px 14px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Card Text */
+
+.stat-card-h3
+{
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--secondary-text-color);
+    margin: 0 0 8px;
+}
+
+.stat-card-h2
+{
+    font-size: 23px;
+    font-weight: 700;
+    color: var(--text-color);
+    margin: 0 0 5px;
+}
+
+.stat-card-p
+{
+    font-size: 11px;
+    color: var(--secondary-text-color);
+    margin: 0;
+    line-height: 1.5;
+}
+
+
+/* Responsive Layout */
+
+@media (max-width: 1000px)
+{
+    .dashboard-stats
+    {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 550px)
+{
+    .dashboard-stats
+    {
+        grid-template-columns: 1fr;
+    }
+}

@@ -1,0 +1,33 @@
+.project-progress-chart
+{
+    background-color: var(--surface-color);
+    color: var(--text-color);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.project-progress-chart h2
+{
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: var(--text-color);
+}
+
+
+@media (max-width: 600px)
+{
+    .project-progress-chart
+    {
+        padding: 15px;
+    }
+
+    .project-progress-chart h2
+    {
+        font-size: 17px;
+        margin-bottom: 15px;
+    }
+}
